@@ -24,11 +24,10 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+         gradle-version: '8.9'
 
       - name: Extract Android project
-        run: |
-          unzip -q JARVIS-Android-Starter.zip -d source
+        run: unzip -q FRIDAY-Android-Starter-Fixed-v2.zip -d source
 
       - name: Build FRIDAY APK
         run: |
